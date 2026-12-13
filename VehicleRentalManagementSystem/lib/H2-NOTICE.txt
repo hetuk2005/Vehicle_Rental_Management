@@ -1,0 +1,14 @@
+H2 Database Engine 2.2.224
+Copyright H2 Group and contributors.
+
+The bundled h2-2.2.224.jar is the unmodified H2 Database Engine distribution.
+This copy is provided under the Mozilla Public License, version 2.0. See MPL-2.0.txt.
+
+Project
+https://h2database.com/
+
+Corresponding source archive
+https://repo.maven.apache.org/maven2/com/h2database/h2/2.2.224/h2-2.2.224-sources.jar
+
+Tagged source
+https://github.com/h2database/h2database/tree/version-2.2.224
